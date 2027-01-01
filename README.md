@@ -1,8 +1,9 @@
-# Onsitetest
-New html for on-site calculations in insurance
-<!-- Open Graph / Facebook Preview -->
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://yourusername.github.io/your-repo-name/" />
-<meta property="og:title" content="On-Site | Interactive Renters Insurance Calculator" />
-<meta property="og:description" content="Simulate payout scenarios, edit policy variables, and describe loss events in plain English to see how your renters insurance coverage actually works." />
-<meta property="og:image" content="https://yourusername.github.io/your-repo-name/preview.png" />
+# On-Site
+
+A static, browser-based renters insurance claim simulator. Estimates are educational examples based on the policy assumptions shown in the calculator; they are not quotes, claim decisions, or guarantees of coverage.
+
+## Publish with GitHub Pages
+
+In the repository settings, enable GitHub Pages from the `main` branch and the root folder. The expected site URL is <https://sassymodz.github.io/Onsitetest/>.
+
+The page includes Open Graph and Twitter metadata plus a Facebook share link. After publishing, paste the site URL into the [Facebook Sharing Debugger](https://developers.facebook.com/tools/debug/) to have Facebook fetch the preview. If the site URL changes, update the canonical URL, social metadata, and share link in `index.html`.
